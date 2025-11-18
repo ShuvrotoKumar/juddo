@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Rome",
+    "country": "Italy",
+    "price": "$5,42k",
+    "duration": "10 Days Trip"
+  },
+  {
+    "id": 2,
+    "name": "London",
+    "country": "UK",
+    "price": "$4,2k",
+    "duration": "12 Days Trip"
+  },
+  {
+    "id": 3,
+    "name": "Full Europe",
+    "country": "Tour",
+    "price": "$15k",
+    "duration": "28 Days Trip"
+  }
+]
